@@ -1,0 +1,6 @@
+{
+  "name": "Own My Rank",
+  "description": "Own My Rank OMR — Interactive digital OMR practice sheet tailored for Rajasthan (RPSC/RSSB) and national competitive exams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

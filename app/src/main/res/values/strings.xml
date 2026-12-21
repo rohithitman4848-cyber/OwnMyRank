@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Own My Rank</string>
+    <string name="tagline_subtitle">Realistic bubble practice, instant grading &amp; AI insights</string>
+    <string name="action_start_test">Start OMR Sheet</string>
+    <string name="action_resume_test">Resume Test</string>
+    <string name="action_discard">Discard</string>
+    <string name="action_save_finish">Save &amp; Finish</string>
+    <string name="action_download_pdf">Download PDF</string>
+    <string name="action_share_result">Share Result</string>
+    <string name="action_history">History</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_copy_summary">Copy Summary</string>
+    <string name="action_whatsapp_share">WhatsApp</string>
+    <string name="action_analyze_ai">Generate AI Insights</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_enter_key">Enter Answer Key</string>
+    <string name="action_skip_key">Skip &amp; Save Sheet</string>
+    <string name="action_evaluate">Evaluate Sheet</string>
+    <string name="label_strict_mode">Strict Exam Mode</string>
+    <string name="desc_hero_banner">OMR answer sheet illustration with mechanical pencil</string>
+</resources>
